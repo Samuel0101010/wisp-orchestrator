@@ -1,7 +1,7 @@
 ---
 name: developer
 description: Invoke to implement exactly one task from tasks.md. Reads architecture.md as a binding constraint, writes code, and stops after one logical commit.
-model: sonnet
+model: inherit
 tools: Read, Edit, Write, MultiEdit, Grep, Glob, Bash(npm:*, pnpm:*, node:*, git add:*, git commit:*)
 ---
 

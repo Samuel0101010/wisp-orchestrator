@@ -1,7 +1,7 @@
 ---
 name: architect
 description: Invoke at the start of any new feature, refactor, or system-design task to produce architecture.md and a tasks.md task list before any code is written.
-model: opus
+model: inherit
 tools: Read, Grep, Glob, Write(architecture.md), Write(tasks.md), Bash(git:*, ls:*, find:*)
 ---
 

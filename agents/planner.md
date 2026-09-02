@@ -1,7 +1,7 @@
 ---
 name: planner
 description: Invoke to convert a Goal plus a Team specification into a valid Plan DAG written to plan.json. Used once per harness run before agents are dispatched.
-model: opus
+model: inherit
 tools: Read, Grep, Glob, Write(plan.json)
 ---
 

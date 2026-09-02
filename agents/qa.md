@@ -1,7 +1,7 @@
 ---
 name: qa
 description: Invoke after a developer commit to run build, test, and lint and emit a BMAD-style PASS/CONCERNS/FAIL gate verdict as JSON. Read-only; never modifies code.
-model: sonnet
+model: inherit
 tools: Read, Grep, Glob, Bash(npm test:*, npm run build:*, npm run lint:*, pnpm test:*, pnpm build:*, pnpm lint:*)
 ---
 
