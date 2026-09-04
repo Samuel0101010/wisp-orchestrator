@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.7.2 — agents inherit the session model
+
+The four bundled agents (`architect`, `developer`, `planner`, `qa`) no longer pin `opus` / `sonnet` in their frontmatter. A session run on Opus 5, Fable 5 or Fable 5.1 now dispatches every WISP agent on that same model, so the harness behaves identically across model tiers and never silently downgrades a reviewer.
+
+### Changed
+
+- **Agent model pins → `inherit`.** Previously `architect`/`planner` forced `opus` and `developer`/`qa` forced `sonnet` regardless of the session model. Now all four inherit the session model (commit `3676425`, modell-robustheit Wave 3).
+
 ## 2.7.1 — installs everywhere: plain-HTTPS plugin clone
 
 A fresh machine without a GitHub SSH key or `known_hosts` entry could not install the plugin: the marketplace's `github` source type resolved to an SSH clone, and Claude Code's suppressed SSH prompts turned the missing host key into a hard `Host key verification failed`. The plugin source is now an explicit HTTPS URL — installing needs no GitHub account, no SSH key, no git config.

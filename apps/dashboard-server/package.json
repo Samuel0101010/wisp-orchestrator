@@ -1,6 +1,6 @@
 {
   "name": "@wisp/dashboard-server",
-  "version": "2.7.1",
+  "version": "2.7.2",
   "private": true,
   "description": "WISP dashboard backend â€” Fastify + Drizzle + WebSocket orchestrator for Claude Code agent crews.",
   "keywords": [
