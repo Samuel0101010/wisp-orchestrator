@@ -9,6 +9,9 @@
     "dev": "remotion studio",
     "render": "remotion render promo-landscape out/wisp-promo-landscape.mp4",
     "render:vertical": "remotion render promo-vertical out/wisp-promo-vertical.mp4",
+    "render:reel": "remotion render reel-ig out/wisp-reel-ig.mp4",
+    "render:reel-idea": "remotion render reel-idea out/wisp-reel-idea.mp4",
+    "render:reel-speed": "remotion render reel-speed out/wisp-reel-speed.mp4",
     "render:all": "npm run render && npm run render:vertical",
     "still": "remotion still",
     "upgrade": "remotion upgrade"

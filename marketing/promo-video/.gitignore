@@ -2,3 +2,10 @@ node_modules/
 out/
 .remotion/
 .tts/
+
+# Generiertes Audio (scripts/make-*-music.mjs, make-reels-voice.mjs) - neu erzeugen statt einchecken
+public/audio/reel-theme.wav
+public/audio/reel-idea-theme.wav
+public/audio/reel-speed-theme.wav
+public/audio/vo-idea/
+public/audio/vo-speed/
