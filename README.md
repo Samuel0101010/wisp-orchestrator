@@ -8,6 +8,14 @@
 
 <p align="center"><b>Watch a team of Claude agents build, preview, and iterate on your app — live in your browser.</b></p>
 
+> [!WARNING]
+> **WISP is no longer maintained.** Development ended with v2.7.2 and this repository is archived. There will be no further features, bug fixes, or security updates.
+>
+> - **Known vulnerabilities:** on 2026-12-21, `pnpm audit --prod` reported 110 advisories in the pinned dependencies (2 critical, 37 high). They have not been assessed for exploitability in WISP and will not be fixed here.
+> - **Unattended agents:** WISP starts Claude agents with `--permission-mode bypassPermissions`, so they run without per-action approval prompts.
+>
+> If you still want to try it, use an isolated environment (VM or container) and keep the dashboard bound to `127.0.0.1`. Everything below describes the project as of v2.7.2.
+
 <p align="center">
   <a href="https://github.com/Samuel0101010/wisp-orchestrator/releases"><img src="https://img.shields.io/badge/Release-v2.7.2-C2A148?style=for-the-badge" alt="Release v2.7.2"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge" alt="License: Apache 2.0"></a>
