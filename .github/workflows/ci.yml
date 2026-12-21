@@ -68,7 +68,7 @@ jobs:
 
   e2e:
     name: e2e
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # pinned Playwright does not support 26.04
     timeout-minutes: 15
     needs: verify
     steps:
